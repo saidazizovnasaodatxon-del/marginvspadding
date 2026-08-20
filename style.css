@@ -1,0 +1,34 @@
+.mavzu {
+    background-color: #311313;
+    color: white;
+    text-align: center;
+    width: 500px;
+    height: 70px;
+    font-size: 30px;
+    margin: auto;
+    margin-bottom: 50px;
+}
+
+body{
+    background-color: #2A5D5A;
+
+}
+
+.box{
+    background-color: black;
+    width: 1000px;
+    height: 530px;
+    margin-top: 50px;
+    margin-left: 220px;  
+    border: 10px solid #FF0606;                                                                                                                         
+}
+
+.margin{
+    color: black;
+    padding: 60px 20px;
+    background-color:#1FE8B7;
+    margin: 50px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
